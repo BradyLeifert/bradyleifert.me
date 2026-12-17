@@ -1,0 +1,64 @@
+@font-face {
+    font-family: 'Roboto';
+    src: url('assets/Roboto.ttf');
+}
+
+/* UCF website color pallete */
+:root{
+    --gold-font: rgb(255, 201, 4);
+    --white-font: rgb(245, 245, 255);
+    --box-grey: hsl(240, 6%, 14%);
+    --box-grey-hover: hsl(240, 6%, 17%);
+    --bg-grey: rgb(41, 41, 41);
+}
+
+body{
+    font-family: "Roboto", sans-serif;
+    background-color: var(--bg-grey);
+}
+
+div{
+    background-color: var(--box-grey);
+    border-radius: 15px;
+    padding-top: .1rem;
+    padding-bottom: .1rem;
+    padding-left: 1rem;
+    padding-right: 1rem;
+    margin-bottom: 1rem;
+    border: 2px solid var(--gold-font);
+    width: fit-content;
+    transition: 0.2s ease-in-out;
+    transform-origin: left;
+}
+
+div:hover{
+    background-color: var(--box-grey-hover);
+    transform: scale(1.025);
+}
+
+h1, h2{
+    color: var(--white-font);
+}
+
+h2:not(#title){
+    background-color: black;
+    margin-top: -.1rem;
+    margin-bottom: -.1rem;
+    margin-left: -1rem;
+    margin-right: -1rem;
+    padding: 1rem;
+    border-radius: 15px;
+    border-bottom: 2px solid var(--gold-font);
+}
+
+h3{
+    color: var(--gold-font);
+}
+
+li{
+    color: var(--white-font);
+}
+
+a{
+    color: var(--gold-font);
+}
